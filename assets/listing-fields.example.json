@@ -1,0 +1,24 @@
+{
+  "sku": "SAMPLE-200A",
+  "brand": "无品牌",
+  "keywords": [
+    { "term": "generator interlock kit", "level": "主词", "monthly": 11589 },
+    { "term": "interlock kit 200 amp", "level": "次词A", "monthly": 2331 },
+    { "term": "200 amp", "level": "次词B", "monthly": 940 },
+    { "term": "interlock plate", "level": "次词B", "monthly": 410 },
+    { "term": "generator lockout kit", "level": "长尾", "monthly": 320 }
+  ],
+  "title": "Generator Interlock Kit Compatible with Square D QO Homeline 150 200 Amp",
+  "highlights": [
+    "Compatible with QO and Homeline panels, 150 or 200 amp, 1-3/8 in spacing, no drilling"
+  ],
+  "bullets": [
+    "Panel Compatibility: Interlock kit 200 amp compatible with Square D QO and Homeline 150 or 200 amp panels; verify panel label before ordering",
+    "How It Works: Slides between the utility main and generator breaker so only one stays on at a time, helping keep backfeed out of utility lines",
+    "Tool-Friendly Install: Mounts directly with two included shoulder screws and drill bit; no panel cover modification needed",
+    "Complete Package: Includes one aluminum interlock plate, two shoulder screws, printed drill template and reminder labels",
+    "Spacing Check: Measure center to center between the main and generator breaker handles; 1-3/8 in is the only supported spacing"
+  ],
+  "description": "This generator interlock kit is compatible with Square D QO and Homeline panels rated 150 or 200 amp with 1-3/8 in main breaker spacing. The interlock plate slides over the two breakers so the generator breaker and the utility main cannot be on at the same time. Two shoulder screws, a printed template and reminder labels are included. Check the panel label and measure the breaker spacing before ordering. Square D, QO and Homeline are trademarks of Schneider Electric; this product is not made, endorsed or sponsored by Schneider Electric.",
+  "searchTerms": "lockout panel interlocks 200a portable backup power breaker plate"
+}
